@@ -12,3 +12,11 @@ Suivre le tuto d'OpenClassroom : https://openclassrooms.com/courses/des-applicat
 - "npm install --save -dev mocha"
 - "npm install sinon"
 - Express : "npm install -g --save express-generator"
+
+#Paramétrage des fichiers de configuration
+#site_map.json
+- Event : change le nom de la page (afficher sur l'onglet) et le titre le la page (change le header)
+- Cam : si "OFF" cache le lecteur QRcode. Si il y a autre chose que "OFF" il affiche la cam
+#config.json
+Mettre entre "" le nom du profil puis après les ':' écrire entre "" en premier le profil puis ajouter une ',' et enfin la liste de toous les metiers liés au profil, séparer par une virgule. Pour terminer la ligne il faut mettre une virgule sauf si c'est la derniere ligne.
+
